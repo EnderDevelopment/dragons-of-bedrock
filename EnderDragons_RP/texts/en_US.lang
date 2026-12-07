@@ -1,0 +1,4 @@
+entity.bookdragons:fire_dragon.name=Fire Dragon
+entity.bookdragons:ice_dragon.name=Ice Dragon
+action.interact.ride.fire_dragon=Ride Fire Dragon
+action.interact.ride.ice_dragon=Ride Ice Dragon

@@ -1,0 +1,24 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "bookdragons:fire_dragon",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/fire_dragon"
+      },
+      "geometry": {
+        "default": "geometry.bookdragons_fire_dragon"
+      },
+      "render_controllers": ["controller.render.bookdragons_dragon"],
+      "animations": {
+        "move": "animation.bookdragons_dragon.fly"
+      },
+      "scripts": {
+        "animate": ["move"]
+      }
+    }
+  }
+}
